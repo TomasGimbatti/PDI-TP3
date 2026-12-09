@@ -4,7 +4,6 @@ Trabajo Práctico N°3 de **Procesamiento de Imágenes I** – Tecnicatura Unive
 
 El script detecta las dos líneas del carril por el que circula un auto en dos videos grabados con una cámara fija en el interior del vehículo, y genera cada video con las líneas resaltadas en **azul**.
 
-![Resultados](img/resultados.png)
 
 ## Consigna
 
@@ -20,7 +19,7 @@ TP_3/
 ├── img/                  # Imágenes usadas en este README
 ├── main.py               # Script principal
 ├── requirements.txt      # Dependencias
-├── Informe_PDI_TP3_Nasini_Gimbatti_Longo_Paredes.pdf   # Informe
+├── Informe_PDI_TP3_Nasini_Gimbatti_Longo.pdf   # Informe
 └── README.md
 ```
 
@@ -68,18 +67,6 @@ Para cada frame del video:
 8. **Validación y suavizado temporal:** se acepta el par si las rectas no se cruzan y se promedian los últimos 5 pares válidos.
 9. **Dibujo:** las dos rectas se dibujan en azul con `cv2.line` y el frame se guarda con `cv2.VideoWriter`.
 
-![Región de interés](img/roi.png)
-
-## Resultados
-
-| | ruta_1.mp4 | ruta_2.mp4 |
-|---|---|---|
-| Frames | 221 | 681 |
-| Frames con las dos líneas detectadas | 221 | 681 |
-| Umbral de Otsu | 151 – 155 | 136 – 150 |
-| Segmentos de Hough por frame (promedio) | 13 | 14 |
-
-El análisis completo de cada etapa, los problemas encontrados y las limitaciones están en el [informe](Informe_PDI_TP3_Nasini_Gimbatti_Longo_Paredes.pdf).
 
 ## Limitaciones
 
@@ -93,7 +80,7 @@ El análisis completo de cada etapa, los problemas encontrados y las limitacione
 - `numpy`
 - `matplotlib`
 
-## Autores
+## Integrantes
 
 - Gimbatti Tomás
 - Nasini Rodrigo
